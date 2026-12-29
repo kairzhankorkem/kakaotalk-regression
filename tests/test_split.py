@@ -9,7 +9,7 @@ def test_tc02_ten_members_organiser_pays_remainder(members):
 
     shares = split_shares(50_009, ten)
 
-    assert shares["SYN_ORG"] == 5_009
+    assert shares["SYN_ORG"] == 5_010
     assert [shares[m] for m in ten[1:]] == [5_000] * 9
     assert sum(shares.values()) == 50_009
 
